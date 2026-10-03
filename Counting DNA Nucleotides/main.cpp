@@ -16,12 +16,16 @@ int main(int argc, char **argv)
     }
 
     for (int i = 1; i < argc; i++) {
+        if (std::string(argv[i]) == "-h") {
+            counter.displayHelp();
+            return SUCCESS;
+        }
         if (std::string(argv[i]) == "-f") {
             if ((argc - i) < 2) {
                 counter.displayHelp();
                 return FAILURE;
             }
-    
+
             for (int j = i + 1; j < argc; j++) {
                 if (std::string(argv[j]) == "-n") {
                     break;
