@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/transcriptor.dir/link.d CMakeFiles/transcriptor.dir/main.cpp.o CMakeFiles/transcriptor.dir/DNATranscriptor.cpp.o -o transcriptor
