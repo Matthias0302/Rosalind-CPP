@@ -1,3 +1,0 @@
-/home/matthiasb/Projects/ROSALIND/Rosalind-CPP/Transcribing DNA into RNA /build/CMakeFiles/transcriptor.dir
-/home/matthiasb/Projects/ROSALIND/Rosalind-CPP/Transcribing DNA into RNA /build/CMakeFiles/edit_cache.dir
-/home/matthiasb/Projects/ROSALIND/Rosalind-CPP/Transcribing DNA into RNA /build/CMakeFiles/rebuild_cache.dir
