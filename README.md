@@ -4,6 +4,8 @@ This repository contains all the problems I did in Rosalind
 
 ## How to build problems
 
+Go into the directory of the problem you want to build and execute those commands:
+
 ```bash
 cmake -B build
 cmake --build build
