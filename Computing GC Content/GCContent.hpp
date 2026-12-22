@@ -6,33 +6,35 @@
 namespace GC {
     struct Content {
       std::string DNA_id;
+      std::string error;
       float gc; // percentage
     };
 
 } //namespace
 
-std::ostream &operator<<(std::ostream &os, const GC::Content &content)
+inline std::ostream &operator<<(std::ostream &os, const GC::Content &content)
 {
-    os << content.DNA_id << "\n" << content.gc << "%\n";
+    os << content.DNA_id << "\n" << content.gc
+        << (content.error.empty() ? "" : ("\nError:\n" + content.error));
     return os;
 }
 
-bool operator<(const GC::Content &c1, const GC::Content &c2)
+inline bool operator<(const GC::Content &c1, const GC::Content &c2)
 {
     return c1.gc < c2.gc;
 }
 
-bool operator<=(const GC::Content &c1, const GC::Content &c2)
+inline bool operator<=(const GC::Content &c1, const GC::Content &c2)
 {
     return c1.gc <= c2.gc;
 }
 
-bool operator>(const GC::Content &c1, const GC::Content &c2)
+inline bool operator>(const GC::Content &c1, const GC::Content &c2)
 {
     return c1.gc > c2.gc;
 }
 
-bool operator>=(const GC::Content &c1, const GC::Content &c2)
+inline bool operator>=(const GC::Content &c1, const GC::Content &c2)
 {
     return c1.gc >= c2.gc;
 }
