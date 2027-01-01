@@ -1,6 +1,6 @@
 # Rosalind cpp
 
-This repository contains all the problems I did in Rosalind
+This repository contains all the problems I did in Rosalind without AI.
 
 ## How to build problems
 
